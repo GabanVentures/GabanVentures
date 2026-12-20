@@ -4,6 +4,8 @@ Senior Software Engineer, Austin, TX. 20+ years across frontend engineering, pro
 
 I build and operate LLM agent systems in production: tool and function calling, prompt and skill design, workflow orchestration, and human-in-the-loop approvals with audit trails and guardrails. I work as an agent orchestrator, directing, coordinating, and managing fleets of AI agents and agent orchestrators to plan, build, review, and operate production systems.
 
+My daily agent fleet: Claude and Claude Code, Codex and GPT agents, Kimi, and GrokBot as the operational and planning layer.
+
 ## Currently building: Nument Trade
 
 Trading automation platform running a rules-based SPX options strategy. Live-money execution, broker integrations, and operator dashboards. The software is designed, built, and operated by AI agents under human direction; the trading logic itself is deterministic, not AI-driven.
@@ -26,7 +28,7 @@ Most of this work lives in private repositories. My contribution graph shows pri
 
 ## Stack
 
-- AI and agents: LLM application development, tool and function calling, prompt and skill design, workflow orchestration, agent evals, human-in-the-loop systems, GitHub Copilot, Claude Code, Claude, Codex
+- AI and agents: LLM application development, tool and function calling, prompt and skill design, workflow orchestration, agent evals, human-in-the-loop systems, GitHub Copilot, Claude Code, Claude, Codex, GPT agents, GrokBot, Kimi
 - Languages: TypeScript, JavaScript, Rust, SQL, HTML, CSS and SASS
 - Frontend: React, Svelte 5, SvelteKit, Next.js, Vue 3, Angular, Redux, Tailwind
 - Backend and infra: Node.js, Express, Fastify, PostgreSQL, Supabase, REST APIs, Vercel, GitHub Actions, CI/CD
